@@ -1,11 +1,3 @@
----
-
-### 📂 Projeto 2: `AED_TP`
-Aqui você tem algoritmos de **Algoritmos e Estruturas de Dados (AED)**, cobrindo tópicos fundamentais como ponteiros e funções separadas. Isso prova que você entende como o computador gerencia a memória.
-
-Substitua o Readme por este:
-
-```markdown
 # Algoritmos e Estruturas de Dados (AED) - Laboratório de Algoritmos
 
 Este repositório reúne uma série de exercícios estruturados voltados ao estudo aprofundado de lógica computacional, otimização de algoritmos e gerenciamento de memória.
