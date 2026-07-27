@@ -1,11 +1,13 @@
-# Algoritmos e Estruturas de Dados (AED) - Laboratório de Algoritmos
+# Algorithms and Data Structures (AED) - Algorithms Lab
 
-Este repositório reúne uma série de exercícios estruturados voltados ao estudo aprofundado de lógica computacional, otimização de algoritmos e gerenciamento de memória.
+This repository features a series of structured exercises focused on the in-depth study of computational logic, algorithm optimization, and memory management.
 
-## 🧠 Conceitos e Estruturas Abordadas:
-* **Gerenciamento de Memória (Ponteiros):** Implementação de lógicas utilizando ponteiros para manipulação direta de endereços de memória em C.
-* **Modularização:** Divisão de sistemas complexos em funções e procedimentos isolados para reaproveitamento de código.
-* **Resolução de Problemas Lógicos:** Bateria de algoritmos matemáticos e de ordenação voltados para ganho de performance e entendimento de complexidade.
+🧠 **Concepts & Structures Covered:**
 
-## 🛠️ Tecnologias Utilizadas:
-* Linguagem C
+* **Memory Management (Pointers):** Implementation of logic using pointers for direct memory address manipulation in C.
+* **Modularization:** Breaking down complex systems into isolated functions and procedures for code reusability.
+* **Logical Problem Solving:** A set of mathematical and sorting algorithms designed to improve performance and understand algorithmic complexity.
+
+🛠️ **Technologies Used:**
+
+* C Language
